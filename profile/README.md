@@ -35,5 +35,3 @@ Your films are on Letterboxd, your series on Simkl, your anime on MyAnimeList, y
 | You want to write code | [How to contribute](https://github.com/otium-library/otium/blob/main/CONTRIBUTING.md) |
 | You want to know what changed | [Changelog](https://github.com/otium-library/otium/blob/main/CHANGELOG.md) |
 | You care about privacy | [Privacy policy](https://github.com/otium-library/otium/blob/main/docs/PRIVACY.md) |
-
-Otium was started by [Ahmad Maruf Hossain](https://github.com/SpicyFalcon619).
