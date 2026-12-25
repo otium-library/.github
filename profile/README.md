@@ -22,7 +22,10 @@
   <a href="https://github.com/otium-library/otium/blob/main/CHANGELOG.md">What is new</a>
 </p>
 
-<a href="https://github.com/otium-library/otium"><img src="https://raw.githubusercontent.com/otium-library/otium/main/docs/home.jpg" alt="The home screen of Otium: a big picture of the next episode, and a row of series to carry on with"></a>
+<a href="https://github.com/otium-library/otium"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/otium-library/otium/main/docs/light-home.jpg">
+  <img src="https://raw.githubusercontent.com/otium-library/otium/main/docs/home.jpg" alt="The home screen of Otium: a big picture of the next episode, and a row of series to carry on with">
+</picture></a>
 
 ---
 
@@ -48,8 +51,10 @@ flowchart LR
 | ![The page of a series with its seasons and episodes](https://raw.githubusercontent.com/otium-library/otium/main/docs/series.jpg) | ![A grid of episode ratings, season by season](https://raw.githubusercontent.com/otium-library/otium/main/docs/ratings-map.jpg) |
 | **A film, and what you thought of it** | **An album you can listen into** |
 | ![The page of a film with your rating](https://raw.githubusercontent.com/otium-library/otium/main/docs/film.jpg) | ![The page of an album with its songs](https://raw.githubusercontent.com/otium-library/otium/main/docs/album.jpg) |
-| **The Lounge, when you cannot decide** | **The light theme** |
-| ![The shuffle has picked a title](https://raw.githubusercontent.com/otium-library/otium/main/docs/lounge.jpg) | ![The anime section in the light theme](https://raw.githubusercontent.com/otium-library/otium/main/docs/light.jpg) |
+| **A game, also one Steam does not sell** | **The Lounge, when you cannot decide** |
+| ![The page of a game with scores and trailers](https://raw.githubusercontent.com/otium-library/otium/main/docs/game.jpg) | ![The shuffle has picked a title](https://raw.githubusercontent.com/otium-library/otium/main/docs/lounge.jpg) |
+| **The light theme: a section** | **The light theme: a title** |
+| ![The anime section in the light theme](https://raw.githubusercontent.com/otium-library/otium/main/docs/light.jpg) | ![The page of a series in the light theme](https://raw.githubusercontent.com/otium-library/otium/main/docs/light-series.jpg) |
 
 ---
 
